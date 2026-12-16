@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Boka</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:"Segoe UI",Tahoma,sans-serif;background:linear-gradient(135deg,#1a103c,#4a154b,#ff4b7d) fixed;color:#fff;padding:20px 16px;overflow-x:hidden}
+main{width:100%;max-width:440px;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:28px 22px;text-align:center;box-shadow:0 20px 45px rgba(0,0,0,.35)}
+[hidden]{display:none!important}
+section{display:flex;flex-direction:column;align-items:center;gap:14px;min-height:390px;justify-content:center}
+.buddy{width:120px;height:120px;animation:float 2.4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+h1{color:#fff;font-size:1.7rem}
+p,li{line-height:1.6}
+ul{list-style:none;display:flex;flex-direction:column;gap:8px;width:100%}
+li{background:rgba(0,0,0,.25);border-radius:12px;padding:8px 12px}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+button:focus-visible{outline:3px solid #ffbe0b;outline-offset:2px}
+.btn{box-shadow:0 8px 20px rgba(251,86,7,.4);background:linear-gradient(135deg,#ffbe0b,#fb5607);color:#1a103c;font-weight:700;border-radius:999px;padding:11px 22px}
+.btn:disabled{opacity:.35;cursor:default}
+.cake{display:flex;flex-direction:column;align-items:center}
+#flames{min-height:1.6em}.big{font-size:4rem}
+.gifts{display:flex;gap:18px}.gifts button{font-size:2.8rem}
+#gift{font-weight:700;color:#ffbe0b;min-height:1.6em}
+nav{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.confetti{position:fixed;top:-30px;width:10px;height:14px;border-radius:2px;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.buddy{animation:none}.confetti{display:none}}
+</style>
+<main><section><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><path d="M45 68q15 14 30 0" fill="none" stroke="#4a2400" stroke-width="4" stroke-linecap="round"/></svg><h1>Happy Birthday, Boka! 🎂</h1><p>Aaj ka din sirf tumhare naam! Main hoon Laddoo, chalo party shuru karein.</p></section><section hidden><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><ellipse cx="60" cy="73" rx="9" ry="11" fill="#4a2400"/></svg><h1>Cake time 🎂</h1><p id="cakeMsg">Ek wish socho, phir candles bujhao.</p><button class="cake" id="cake" type="button" aria-label="Candles bujhao"><span id="flames">🔥 🔥 🔥</span><span class="big">🎂</span></button><button class="btn" id="blow" type="button">Phoonk maaro 🌬️</button></section><section hidden><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><path d="M45 68q15 14 30 0" fill="none" stroke="#4a2400" stroke-width="4" stroke-linecap="round"/></svg><h1>Tumhare liye wishes ✨</h1><ul><li>Khush raho, mast raho 😄</li><li>Saare sapne poore hon 🌈</li><li>Sehat hamesha achhi rahe 💪</li><li>Aur masti kabhi kam na ho 🥳</li></ul></section><section hidden><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><ellipse cx="60" cy="73" rx="9" ry="11" fill="#4a2400"/></svg><h1>Ek gift chuno 🎁</h1><p>Teeno mein se ek dabba kholo.</p><div class="gifts"><button type="button" data-g="Ek bada sa hug 🤗">🎁</button><button type="button" data-g="Ek virtual pizza 🍕">🎁</button><button type="button" data-g="Dher saari shubhkaamnayein 🌟">🎁</button></div><p id="gift" aria-live="polite"></p></section><section hidden><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><path d="M45 68q15 14 30 0" fill="none" stroke="#4a2400" stroke-width="4" stroke-linecap="round"/></svg><h1>Party kab de rahe ho? 🍕</h1><p>Sach sach batao.</p><button class="btn" type="button" data-p="Pakka! Screenshot le liya 📸">Aaj hi!</button><button class="btn" type="button" data-p="Kal bhi chalega, par pizza double hoga 🍕🍕">Jaldi hi</button><p id="party" aria-live="polite"></p></section><section hidden><svg class="buddy" viewBox="0 0 120 120" role="img" aria-label="Laddoo, ek hansta hua laddoo">
+<circle cx="60" cy="64" r="44" fill="#ffb627"/>
+<g fill="#ffd166"><circle cx="36" cy="42" r="6"/><circle cx="85" cy="45" r="5"/><circle cx="30" cy="78" r="5"/><circle cx="88" cy="82" r="6"/><circle cx="60" cy="98" r="5"/></g>
+<path d="M42 24L60 2l18 22z" fill="#8e44ad"/><circle cx="60" cy="4" r="4" fill="#ec407a"/>
+<circle cx="46" cy="55" r="5" fill="#4a2400"/><circle cx="74" cy="55" r="5" fill="#4a2400"/><path d="M45 68q15 14 30 0" fill="none" stroke="#4a2400" stroke-width="4" stroke-linecap="round"/></svg><h1>Aakhri wish 💌</h1><p>🥳 Boka, dosti aur masti hamesha aisi hi bani rahe! Happy Birthday! 🎈</p><p><em>— Aditya</em></p></section><nav><button class="btn" id="prev" type="button">← Peeche</button><span id="count"></span><button class="btn" id="next" type="button">Aage →</button></nav></main>
+<script>
+const $=id=>document.getElementById(id), pages=[...document.querySelectorAll("section")];
+let n=0;
+function party(k){for(let i=0;i<k;i++){const e=document.createElement("div");e.className="confetti";e.style.background=["#ffbe0b","#fb5607","#ff006e","#8338ec","#3a86ff","#06d6a0"][i%6];e.style.left=Math.random()*95+"vw";e.style.animationDelay=Math.random()+"s";document.body.append(e);setTimeout(()=>e.remove(),4200)}}
+function show(i){n=Math.max(0,Math.min(pages.length-1,i));pages.forEach((p,j)=>p.hidden=j!==n);$("prev").disabled=n===0;$("next").disabled=n===pages.length-1;$("count").textContent=(n+1)+" / "+pages.length;if(n===0||n===pages.length-1)party(30)}
+$("prev").onclick=()=>show(n-1);$("next").onclick=()=>show(n+1);
+function blow(){$("flames").textContent="💨";$("cakeMsg").textContent="Yay! Aapki wish poori ho 🥳";party(35)}
+$("blow").onclick=blow;$("cake").onclick=blow;
+document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{$("gift").textContent=b.dataset.g;party(20)});
+document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{$("party").textContent=b.dataset.p;party(20)});
+show(0);
+</script>
+</html>
